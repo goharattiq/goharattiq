@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gohar Attiq · Senior Software Engineer</title>
+  <meta name="description" content="Gohar Attiq is a senior software engineer at Arbisoft in Lahore, Pakistan. Full-stack engineer shipping production SaaS: meeting intelligence, payments and fintech. Maker of BranchLens." />
+  <meta property="og:title" content="Gohar Attiq · Senior Software Engineer" />
+  <meta property="og:description" content="Full-stack engineer in Lahore shipping production SaaS end to end, and the maker of BranchLens." />
+  <meta property="og:type" content="website" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f4a'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E" />
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Gohar Attiq, home">GA</a>
+      <nav aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <p class="eyebrow">Senior Software Engineer · Lahore, Pakistan</p>
+      <h1>Gohar Attiq</h1>
+      <p class="lede">
+        Full-stack engineer with 5+ years shipping production SaaS end to end: meeting-intelligence
+        pipelines, payment infrastructure and high-volume fintech systems. I lead engineering on
+        Textalize at <a href="https://arbisoft.com" rel="noopener">Arbisoft</a>, and I make
+        <a href="#branchlens">BranchLens</a> on the side.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="https://github.com/goharattiq" rel="noopener me">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/goharattiq/" rel="noopener me">LinkedIn</a>
+      </div>
+      <dl class="stats">
+        <div><dt>1M+</dt><dd>transactions a day through a rewards module I built</dd></div>
+        <div><dt>63%</dt><dd>smaller JS bundle, with INP down from 272 ms to 72 ms</dd></div>
+        <div><dt>5+ yrs</dt><dd>building and leading on production SaaS</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap section" id="work" aria-labelledby="work-h">
+      <h2 id="work-h">Selected work</h2>
+
+      <article class="feature" id="branchlens">
+        <div class="feature-body">
+          <p class="tag">Chrome extension · TypeScript · React</p>
+          <h3>BranchLens</h3>
+          <p>
+            A GitHub-style pull request page for your local git branch. Step through commits,
+            read split or unified diffs, tick files as viewed, and catch stray
+            <code>console.log</code>s, <code>.only</code> tests and leaked secrets before you push.
+            Read-only by design: it never writes to your repository.
+          </p>
+          <p class="links">
+            <a href="https://chromewebstore.google.com/detail/branchlens/enobchglodcjghanmmhdlgdapefdgklb" rel="noopener">Chrome Web Store</a>
+            <a href="https://github.com/goharattiq/branchlens" rel="noopener">Source</a>
+          </p>
+        </div>
+        <div class="feature-art" aria-hidden="true">
+          <div class="diff">
+            <div class="diff-head"><span></span><span></span><span></span><b>feature/login ← main</b></div>
+            <div class="row ctx"><i>12</i><code>function signIn(user) {</code></div>
+            <div class="row del"><i>13</i><code>  console.log(user)</code></div>
+            <div class="row add"><i>13</i><code>  audit.record(user.id)</code></div>
+            <div class="row add"><i>14</i><code>  return session.start(user)</code></div>
+            <div class="row ctx"><i>15</i><code>}</code></div>
+            <div class="diff-foot"><span class="check">✓</span> Viewed · 3 of 7 files</div>
+          </div>
+        </div>
+      </article>
+
+      <div class="grid">
+        <article class="card">
+          <p class="tag">macOS · Swift</p>
+          <h3>Daymark</h3>
+          <p>A menu bar app that shows today's screen time at a glance, with a daily and monthly dashboard.</p>
+          <p class="links"><a href="https://github.com/goharattiq/daymark" rel="noopener">Source</a></p>
+        </article>
+        <article class="card">
+          <p class="tag">Web game · JavaScript</p>
+          <h3>Xiangqi Lite</h3>
+          <p>A two-player Chinese chess board game, built to learn real-time play and game-state rules end to end.</p>
+          <p class="links"><a href="https://github.com/goharattiq/xiangqi_lite" rel="noopener">Source</a></p>
+        </article>
+        <article class="card">
+          <p class="tag">Full stack · React · Node · Firebase</p>
+          <h3>DevConnector</h3>
+          <p>A small social network for developers: profiles, posts and discussion, on an Express and React stack.</p>
+          <p class="links"><a href="https://github.com/goharattiq/DevConnector" rel="noopener">Source</a></p>
+        </article>
+        <article class="card">
+          <p class="tag">Systems · C++</p>
+          <h3>Airport Management System</h3>
+          <p>Flight timings, staff, instant tickets and a complaint box. An early project that taught me to model a real domain.</p>
+          <p class="links"><a href="https://github.com/goharattiq/Airport-Management-System" rel="noopener">Source</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section two-col" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <div>
+        <p>
+          At Arbisoft I lead engineering on Textalize, a meeting transcription and intelligence
+          platform. I built the recording-bot system that runs each meeting in its own AWS ECS
+          Fargate container and feeds the pipelines for transcription, speaker diarization,
+          summaries and action items.
+        </p>
+        <p>
+          Before that I built a rewards-transaction module processing 1M+ transactions a day on
+          PayPerks, and the Stripe subscription-billing engine for Moneta.
+        </p>
+        <p>
+          I work AI-first. I've built custom Claude Code agent skills that turn raw Git history
+          into lifecycle-tagged project logs, and I'm a Claude Certified Developer. I also
+          contribute to open source, including
+          <a href="https://github.com/marmelab/react-admin/pull/10504" rel="noopener">react-admin</a> and
+          <a href="https://github.com/mozilla/bleach/pull/744" rel="noopener">mozilla/bleach</a>.
+        </p>
+        <dl class="stack">
+          <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript</dd></div>
+          <div><dt>Backend</dt><dd>Django, DRF, FastAPI, Celery, PostgreSQL, Redis</dd></div>
+          <div><dt>Frontend</dt><dd>React, Next.js</dd></div>
+          <div><dt>Cloud</dt><dd>AWS (ECS Fargate, ECR, RDS, S3, ElastiCache), Docker, GitHub Actions, CircleCI</dd></div>
+          <div><dt>Also</dt><dd>Stripe, Datadog, Sentry, Claude Code, Anthropic API</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap section two-col" id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">Jul 2024 – Present</div>
+          <div>
+            <h3>Senior Software Engineer · Arbisoft</h3>
+            <ul>
+              <li>Lead engineer on Textalize, a meeting transcription and intelligence platform (Django, Celery, Redis, PostgreSQL, React, AWS ECS).</li>
+              <li>Built the meeting-recording bot as an ephemeral ECS Fargate container per meeting, feeding the ML pipelines.</li>
+              <li>Cut the over-the-wire JS bundle by 63% (968 KB to 360 KB gzipped) and improved INP from 272 ms to 72 ms.</li>
+              <li>Architected Moneta's subscription billing engine (FastAPI, Celery, Stripe): multi-tier pricing, automated renewals and webhook-driven sync.</li>
+              <li>Led a 3-engineer team building OMOC, a social-commerce platform (Next.js, Django) with Stripe Connect and real-time chat.</li>
+              <li>Mentor junior engineers through code review, pairing and structured assignments.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">Jul 2021 – Jun 2024</div>
+          <div>
+            <h3>Software Engineer · Arbisoft</h3>
+            <ul>
+              <li>Shipped 45 features and fixes on PayPerks, a fintech-edtech rewards platform, in a 9-person team (Django/DRF, React).</li>
+              <li>Engineered a rewards-transaction module processing 1M+ transactions daily, with automated reconciliation replacing hours of manual work.</li>
+              <li>Implemented role-based authorization across React and Django, and raised test coverage by 20%+.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">May 2020 – Jul 2021</div>
+          <div>
+            <h3>Software Developer · LumiQ</h3>
+            <p>Freelance. Built the marketing site with Next.js SSR and Material UI, driving a 70% increase in engagement, and scoped features directly with clients.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Oct 2020 – Jun 2021</div>
+          <div>
+            <h3>R&amp;D Intern · AI and Multidisciplinary Research Lab</h3>
+            <p>Built a smart-parking platform (React, Node, Express, MongoDB) and researched ML models for licence-plate reading.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2017 – 2021</div>
+          <div>
+            <h3>BS Computer Science · University of the Punjab</h3>
+            <p>Certifications since: Claude Certified Developer, Foundations (Anthropic, 2026) and Scalability &amp; System Design for Developers (Educative, 2022).</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap section contact" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Say hello</h2>
+      <p>The best way to reach me is a message on LinkedIn, or an issue on one of my repos.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.linkedin.com/in/goharattiq/" rel="noopener me">LinkedIn</a>
+        <a class="btn" href="https://github.com/goharattiq" rel="noopener me">GitHub</a>
+        <a class="btn" href="https://x.com/GoharAttiq" rel="noopener me">X</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span>© <span id="year">2026</span> Gohar Attiq</span>
+    <span>Built by hand in Lahore.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
